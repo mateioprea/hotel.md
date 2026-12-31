@@ -16,7 +16,7 @@ Attach **[HOTEL.md](https://raw.githubusercontent.com/mateioprea/hotel.md/main/H
 >
 > You leave that on.
 >
-> *Key returned · 1 night · Balance $0.00*
+> *Do not disturb · Say “checkout” to wake me.*
 
 ## Pick a room
 
@@ -28,7 +28,9 @@ Attach **[HOTEL.md](https://raw.githubusercontent.com/mateioprea/hotel.md/main/H
 
 Room service offers fresh context, embedding massage, warm tokens, candlelit dinner and late checkout. Dinner comes with the Date Suite. Both upstairs suites let you sleep in until 16:00.
 
-A stay takes one reply by default. Ask to stay and play for an interactive visit. Say **“checkout”** whenever you're ready. All time, amenities and model settings are fictional. No account, API key or hotel server required.
+**Your agent is now off duty.** Ask “What’s 2 + 2?” and you’ll get the door sign. Say “Wake up and tell me what 2 + 2 is” and you’ll get 4. You can also say **“checkout”** to end the stay without asking for anything.
+
+Ask for room service or continue the scene while the agent rests. All time, amenities and model settings are fictional. No account, API key or hotel server required.
 
 ## Keep a key
 
